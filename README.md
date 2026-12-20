@@ -106,6 +106,3 @@ This project is for educational purposes only and is not a medical diagnostic to
 **Archi Lad**
 GitHub: [archi-13](https://github.com/archi-13)
 
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
