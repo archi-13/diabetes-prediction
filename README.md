@@ -103,8 +103,8 @@ This project is for educational purposes only and is not a medical diagnostic to
 
 ## Author
 
-**Dhruv Bhavin Shah**
-GitHub: [@your-username](https://github.com/your-username)
+**Archi Lad**
+GitHub: [archi-13](https://github.com/archi-13)
 
 ## License
 
